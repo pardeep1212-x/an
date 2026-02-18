@@ -1,6 +1,5 @@
 import express from "express";
 import db from "../DB/index.js";
-import db from "../DB/index.js";
 import bcrypt from "bcrypt";
 import jwt from "jsonwebtoken";
 import { UserSchema } from "./user.model.js";
